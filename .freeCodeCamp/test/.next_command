@@ -1,0 +1,32 @@
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+psql --username=freecodecamp --dbname=postgres
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+chmod +x salon.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+./salon.sh
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+pg_dump -cC --inserts -U freecodecamp salon > salon.sql
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git status
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote -v
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote set-url origin https://github.com/Utkarsh7545/Build-a-Salon-Appointment-Scheduler.git
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git init
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git remote set-url origin https://github.com/Utkarsh7545/Build-a-Salon-Appointment-Scheduler.git
+echo $PWD >> /workspace/project/.freeCodeCamp/test/.cwd
+history -a
+git add .
